@@ -341,7 +341,11 @@ function SessionCard({
         <div>
           <h2 className="font-semibold text-slate-900">{title}</h2>
           <p className="text-xs text-slate-500">
-            {hours != null ? `${formatHours(hours)} hrs rendered` : 'Session in progress'}
+            {hours != null
+              ? `${formatHours(hours)} hrs rendered`
+              : timeIn || timeOut
+                ? 'Session in progress'
+                : 'Not started'}
           </p>
         </div>
       </div>
@@ -355,7 +359,7 @@ function SessionCard({
             disabled={inDisabled || saving}
             onClick={onPunchIn}
           >
-            {inDisabled ? 'Recorded' : `Punch ${inLabel}`}
+            Punch {inLabel}
           </button>
         </div>
         <div className="rounded-lg border border-slate-200 bg-slate-50 p-3 text-center">
@@ -366,7 +370,7 @@ function SessionCard({
             disabled={outDisabled || saving}
             onClick={onPunchOut}
           >
-            {outDisabled ? 'Recorded' : `Punch ${outLabel}`}
+            Punch {outLabel}
           </button>
         </div>
       </div>
