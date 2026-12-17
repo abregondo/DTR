@@ -1,0 +1,10 @@
+# Supabase CLI project configuration.
+# Link the CLI with:  npx supabase link --project-ref focmqiogdrbtqdphswhn
+project_id = "dtr"
+
+[functions.admin-students]
+# Auth is handled by the x-admin-secret header inside the function.
+verify_jwt = false
+
+[functions.adjust-attendance]
+verify_jwt = false
