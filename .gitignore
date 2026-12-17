@@ -23,7 +23,8 @@ dist-ssr
 *.sln
 *.sw?
 
-# Local env (real keys)
-.env
+# .env is intentionally tracked: it only holds the publishable key
+# (public by design, shipped in the client bundle). Never put sb_secret_
+# keys or ADMIN_SECRET here.
 
 supabase/.temp/
