@@ -246,7 +246,7 @@ export function GenerateDtrPage() {
               Total: <strong className="text-maroon-800">{formatHours(totalHours)} hrs</strong> over{' '}
               {records.length} day{records.length === 1 ? '' : 's'}
             </span>
-            <span>Includes student &amp; supervisor signature blocks</span>
+            <span>Civil Service Form No. 48 · one page per month</span>
           </div>
         </div>
       </div>
